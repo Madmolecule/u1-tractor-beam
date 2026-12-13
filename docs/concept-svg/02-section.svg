@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<style>
+text{font-family:'DejaVu Sans',sans-serif;fill:#E8ECF0}
+.t{font-size:40px;font-weight:bold}.s{font-size:22px;fill:#AEB6BF}.l{font-size:18px;fill:#C9D1D9}.h{font-size:20px;font-weight:bold}.f{font-size:16px;fill:#7D8792}
+.ol{stroke:#0B0D10;stroke-width:4;stroke-linejoin:round}
+.ld{stroke:#5E6670;stroke-width:2;fill:none}
+</style>
+<defs>
+<marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="#2EC4A0"/></marker>
+<marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="#FF8A3D"/></marker>
+<marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="#9AA3AD"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#EEF0F2"/><path d="M0 10L10 0" stroke="#B9C0C8" stroke-width="2"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2028"/><stop offset="1" stop-color="#0F1216"/></linearGradient>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<text x="60" y="80" class="t">Cross-section: two sealed exhaust paths</text>
+<text x="60" y="116" class="s">Separate air, separate filters, separate fans. Nothing short-circuits to room air.</text>
+<!-- lid -->
+<g fill="#CFE3EE" fill-opacity=".35" stroke="#A9C3D1" stroke-width="2"><rect x="200" y="806" width="340" height="16"/><rect x="620" y="806" width="160" height="16"/><rect x="860" y="806" width="340" height="16"/></g>
+<text x="210" y="852" class="f">PopCap lid (clear acrylic)</text>
+<!-- LED glow down -->
+<polygon points="450,822 532,822 520,930 380,930" fill="#FFF4D6" opacity=".18"/>
+<polygon points="868,822 950,822 1020,930 880,930" fill="#FFF4D6" opacity=".18"/>
+<!-- base plate -->
+<g fill="#1E2227" class="ol"><rect x="440" y="770" width="100" height="34" rx="10"/><rect x="620" y="770" width="160" height="34" rx="6"/><rect x="860" y="770" width="100" height="34" rx="10"/></g>
+<rect x="450" y="800" width="82" height="6" rx="3" fill="#FFF4D6"/><rect x="868" y="800" width="82" height="6" rx="3" fill="#FFF4D6"/>
+<!-- flange inside -->
+<path d="M470 822 L540 822 L540 846 L470 846 Z M620 822 L780 822 L780 846 L620 846 Z M860 822 L930 822 L930 846 L860 846 Z" fill="#2B2F35" class="ol"/>
+<!-- gaskets -->
+<g stroke="#E040FB" stroke-width="6" stroke-linecap="round">
+<line x1="476" y1="804" x2="534" y2="804"/><line x1="626" y1="804" x2="774" y2="804"/><line x1="866" y1="804" x2="924" y2="804"/>
+<line x1="476" y1="824" x2="534" y2="824"/><line x1="626" y1="824" x2="774" y2="824"/><line x1="866" y1="824" x2="924" y2="824"/>
+<line x1="540" y1="474" x2="580" y2="474"/><line x1="820" y1="474" x2="860" y2="474"/>
+<line x1="700" y1="500" x2="700" y2="760"/>
+</g>
+<!-- beam housing -->
+<path d="M500 770 L560 474 L840 474 L900 770 Z" fill="#F2A623" fill-opacity=".22" stroke="#F2A623" stroke-width="4"/>
+<!-- divider -->
+<rect x="694" y="168" width="12" height="678" fill="#97C459" class="ol" stroke-width="2"/>
+<!-- filters -->
+<rect x="548" y="680" width="134" height="60" rx="6" fill="url(#hatch)" class="ol" stroke-width="3"/>
+<rect x="718" y="680" width="134" height="60" rx="6" fill="url(#hatch)" class="ol" stroke-width="3"/>
+<!-- fans -->
+<rect x="570" y="560" width="110" height="70" rx="10" fill="#15181C" class="ol" stroke-width="3"/>
+<circle cx="625" cy="595" r="28" fill="#23272D" stroke="#2EC4A0" stroke-width="3"/><circle cx="625" cy="595" r="8" fill="#3A3F46"/>
+<rect x="720" y="560" width="110" height="70" rx="10" fill="#15181C" class="ol" stroke-width="3"/>
+<circle cx="775" cy="595" r="28" fill="#23272D" stroke="#FF8A3D" stroke-width="3"/><circle cx="775" cy="595" r="8" fill="#3A3F46"/>
+<!-- saucer hull section -->
+<path d="M300 430 Q700 340 1100 430 Q1110 452 1080 462 Q700 520 320 462 Q290 452 300 430 Z" fill="#3B82C4" fill-opacity=".35" stroke="#3B82C4" stroke-width="4"/>
+<!-- plenums -->
+<path d="M580 474 L580 400 L688 400 L688 474" fill="none" stroke="#2EC4A0" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M820 474 L820 400 L712 400 L712 474" fill="none" stroke="#FF8A3D" stroke-width="3" stroke-dasharray="8 6"/>
+<!-- dial bay (front plane) -->
+<rect x="652" y="414" width="96" height="52" rx="10" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="700" cy="440" r="18" fill="#FF7A1A" opacity=".9"/><circle cx="700" cy="440" r="12" fill="#0B0D10"/>
+<!-- flaps -->
+<line x1="600" y1="384" x2="650" y2="362" stroke="#E6EAEE" stroke-width="5" stroke-linecap="round"/><circle cx="600" cy="384" r="5" fill="#E6EAEE"/>
+<line x1="800" y1="384" x2="750" y2="362" stroke="#E6EAEE" stroke-width="5" stroke-linecap="round"/><circle cx="800" cy="384" r="5" fill="#E6EAEE"/>
+<!-- dome -->
+<path d="M570 384 Q570 230 700 230 Q830 230 830 384" fill="none" stroke="#E6EAEE" stroke-width="5"/>
+<g stroke="#E6EAEE" stroke-width="3"><line x1="610" y1="300" x2="610" y2="270"/><line x1="640" y1="262" x2="640" y2="240"/><line x1="670" y1="246" x2="670" y2="232"/><line x1="730" y1="246" x2="730" y2="232"/><line x1="760" y1="262" x2="760" y2="240"/><line x1="790" y1="300" x2="790" y2="270"/></g>
+<!-- airflow arrows A -->
+<g stroke="#2EC4A0" stroke-width="5" fill="none" marker-end="url(#aA)">
+<line x1="580" y1="930" x2="580" y2="860"/><line x1="610" y1="800" x2="610" y2="748"/><line x1="625" y1="676" x2="625" y2="636"/><line x1="625" y1="555" x2="625" y2="480"/><line x1="634" y1="390" x2="640" y2="300"/>
+</g>
+<g stroke="#FF8A3D" stroke-width="5" fill="none" marker-end="url(#aB)">
+<line x1="820" y1="930" x2="820" y2="860"/><line x1="790" y1="800" x2="790" y2="748"/><line x1="775" y1="676" x2="775" y2="636"/><line x1="775" y1="555" x2="775" y2="480"/><line x1="766" y1="390" x2="760" y2="300"/>
+</g>
+<g stroke="#9AA3AD" stroke-width="4" fill="none" marker-end="url(#aG)"><line x1="650" y1="220" x2="650" y2="170"/><line x1="750" y1="220" x2="750" y2="170"/></g>
+<!-- probe & voc -->
+<circle cx="560" cy="870" r="9" fill="#7F77DD" stroke="#fff" stroke-width="2"/><circle cx="600" cy="878" r="9" fill="#2EC4A0" stroke="#fff" stroke-width="2"/>
+<!-- left labels -->
+<g class="l">
+<text x="60" y="210" class="h" style="fill:#2EC4A0">System 1 · factory fan</text>
+<text x="60" y="238">Runs from the U1's own purifier port.</text>
+<text x="60" y="262">Dial can only stop it (isolated relay)</text>
+<text x="60" y="286">and see it running (optocoupler).</text>
+<line class="ld" x1="300" y1="380" x2="595" y2="378"/><text x="60" y="386">Gravity backdraft flap</text>
+<line class="ld" x1="300" y1="595" x2="566" y2="595"/><text x="60" y="601">Noctua NF-F12 iPPC-24V</text>
+<line class="ld" x1="300" y1="710" x2="544" y2="710"/><text x="60" y="716">HEPA + carbon filter</text>
+<line class="ld" x1="300" y1="880" x2="550" y2="872"/><text x="60" y="886">Top probe + VOC sensor</text>
+<line class="ld" x1="300" y1="930" x2="470" y2="830"/><text x="60" y="936">Flange: 2 sealed intakes</text>
+</g>
+<!-- right labels -->
+<g class="l">
+<text x="1040" y="210" class="h" style="fill:#FF8A3D">System 2 · Dial-controlled</text>
+<text x="1040" y="238">Speed + on/off from the controller.</text>
+<text x="1040" y="262">Vents when hot, purges after prints.</text>
+<line class="ld" x1="712" y1="180" x2="1030" y2="300"/><text x="1040" y="306">Divider fin above the dome</text>
+<line class="ld" x1="748" y1="440" x2="1030" y2="350"/><text x="1040" y="356">Insulated Dial bay (front)</text>
+<line class="ld" x1="860" y1="474" x2="1030" y2="520"/><text x="1040" y="526">TPU gaskets (magenta)</text>
+<line class="ld" x1="706" y1="700" x2="1030" y2="600"/><text x="1040" y="606">Full-height sealed divider</text>
+<line class="ld" x1="930" y1="803" x2="1030" y2="720"/><text x="1040" y="726">LED strips under base plate</text>
+<text x="1040" y="750">shine down through the lid</text>
+</g>
+<!-- hatch inset -->
+<rect x="1220" y="790" width="320" height="250" rx="14" fill="#161A1F" stroke="#2E333A" stroke-width="2"/>
+<text x="1240" y="822" class="h">Rear filter hatch (side view)</text>
+<path d="M1300 1010 L1330 860 L1440 860 L1470 1010 Z" fill="#F2A623" fill-opacity=".22" stroke="#F2A623" stroke-width="3"/>
+<path d="M1446 930 L1462 1010 L1500 1010 L1484 930 Z" fill="#E6EAEE" stroke="#0B0D10" stroke-width="3"/>
+<line x1="1470" y1="920" x2="1520" y2="890" stroke="#9AA3AD" stroke-width="3" marker-end="url(#aG)"/>
+<text x="1240" y="1030" class="f">Covers the filter zone only</text>
+<text x="60" y="1070" class="f">Concept render v0.7 · section through the tractor-beam housing, looking from the front</text>
+</svg>

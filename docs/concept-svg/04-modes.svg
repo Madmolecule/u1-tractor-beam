@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+text{font-family:'DejaVu Sans',sans-serif;fill:#E8ECF0}
+.t{font-size:40px;font-weight:bold}.s{font-size:22px;fill:#AEB6BF}.h{font-size:22px;font-weight:bold}.l{font-size:17px;fill:#C9D1D9}.c{font-size:16px;fill:#AEB6BF}.f{font-size:16px;fill:#7D8792}
+.ol{stroke:#0B0D10;stroke-width:3;stroke-linejoin:round}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2028"/><stop offset="1" stop-color="#0F1216"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="context-stroke"/></marker>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="60" y="80" class="t">Airflow and operating modes</text>
+<text x="60" y="116" class="s">Heat recirculates inside. Exhaust pulls fresh air in through the U1's bottom vents only.</text>
+<!-- chamber -->
+<rect x="100" y="640" width="620" height="90" rx="12" fill="#23272D" class="ol"/>
+<path d="M100 640 L100 330 Q100 310 120 310 L170 310 L176 334 L644 334 L650 310 L700 310 Q720 310 720 330 L720 640 Z" fill="#CFE3EE" fill-opacity=".1" stroke="#A9C3D1" stroke-width="3"/>
+<rect x="160" y="540" width="420" height="10" rx="3" fill="#8A8F96"/>
+<!-- heater at rear (right = rear) -->
+<rect x="600" y="596" width="90" height="40" rx="12" fill="#2B2F35" class="ol"/>
+<circle cx="630" cy="616" r="11" fill="#FF7A1A"/><circle cx="662" cy="616" r="11" fill="#FF7A1A"/>
+<!-- recirc loop -->
+<path d="M600 610 C480 600 300 600 240 520 C200 460 260 400 380 400 C500 400 640 440 660 590" fill="none" stroke="#FF8A3D" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#ar)"/>
+<!-- ufo small -->
+<rect x="350" y="306" width="120" height="28" rx="10" fill="#1E2227" class="ol"/>
+<polygon points="390,240 430,240 450,306 370,306" fill="#F2A623" fill-opacity=".6" class="ol"/>
+<ellipse cx="410" cy="232" rx="96" ry="18" fill="#3B82C4" class="ol"/>
+<path d="M380 220 Q380 190 410 190 Q440 190 440 220 Z" fill="#E6EAEE" class="ol"/>
+<!-- exhaust path -->
+<path d="M160 740 L160 690" stroke="#2EC4A0" stroke-width="5" marker-end="url(#ar)"/>
+<path d="M300 740 L300 690" stroke="#2EC4A0" stroke-width="5" marker-end="url(#ar)"/>
+<path d="M200 620 C260 520 360 420 400 345" fill="none" stroke="#2EC4A0" stroke-width="5" marker-end="url(#ar)"/>
+<path d="M410 180 L410 140" stroke="#9AA3AD" stroke-width="5" marker-end="url(#ar)"/>
+<text x="120" y="780" class="c" style="fill:#2EC4A0">Fresh air in: bottom vents</text>
+<text x="440" y="150" class="c">Exhaust out (duct-ready)</text>
+<text x="400" y="500" class="c" style="fill:#FF8A3D">Heat recirculates</text>
+<text x="560" y="680" class="c">Heater (rear floor)</text>
+<!-- mode cards -->
+<g>
+<rect x="820" y="160" width="720" height="150" rx="16" fill="#3D2410" stroke="#FF8A3D" stroke-width="3"/>
+<circle cx="860" cy="200" r="12" fill="#FF8A3D"/><text x="884" y="208" class="h">Heat</text>
+<text x="848" y="244" class="l">Staged heaters hold the setpoint (up to 60 °C). Both exhausts held off;</text>
+<text x="848" y="270" class="l">flaps closed; factory fan blocked by the isolated relay so they never fight.</text>
+<rect x="820" y="330" width="720" height="130" rx="16" fill="#123B33" stroke="#2EC4A0" stroke-width="3"/>
+<circle cx="860" cy="370" r="12" fill="#2EC4A0"/><text x="884" y="378" class="h">Vent</text>
+<text x="848" y="414" class="l">Fan 2 ramps up when the chamber overshoots or the VOC sensor</text>
+<text x="848" y="440" class="l">reads high. The factory fan keeps its own printer control.</text>
+<rect x="820" y="480" width="720" height="130" rx="16" fill="#2A2640" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="860" cy="520" r="12" fill="#7F77DD"/><text x="884" y="528" class="h">Purge</text>
+<text x="848" y="564" class="l">After a print, run the exhaust until VOCs fall back to baseline,</text>
+<text x="848" y="590" class="l">then stop. Optional trigger from printer status (Moonraker).</text>
+<rect x="820" y="630" width="720" height="130" rx="16" fill="#3A3410" stroke="#F7C948" stroke-width="3"/>
+<circle cx="860" cy="670" r="12" fill="#F7C948"/><text x="884" y="678" class="h">Dry</text>
+<text x="848" y="714" class="l">Hold about 55 °C with the exhaust closed until the humidity sensor</text>
+<text x="848" y="740" class="l">says the filament is dry, then finish.</text>
+</g>
+<text x="60" y="860" class="f">Concept v0.7 · the saucer's rim lights, beam glow and status light show the current mode in the same colors · red flash = fault</text>
+</svg>

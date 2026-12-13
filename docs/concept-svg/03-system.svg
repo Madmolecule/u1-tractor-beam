@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<style>
+text{font-family:'DejaVu Sans',sans-serif;fill:#E8ECF0}
+.t{font-size:40px;font-weight:bold}.s{font-size:22px;fill:#AEB6BF}.h{font-size:22px;font-weight:bold}.l{font-size:17px;fill:#C9D1D9}.c{font-size:16px;fill:#AEB6BF}.f{font-size:16px;fill:#7D8792}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2028"/><stop offset="1" stop-color="#0F1216"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="context-stroke"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<text x="60" y="80" class="t">System wiring</text>
+<text x="60" y="116" class="s">Heater current stays in the barn. Only low-current signals go up to the lid.</text>
+<!-- saucer -->
+<rect x="600" y="160" width="440" height="350" rx="18" fill="#17324D" stroke="#3B82C4" stroke-width="3"/>
+<text x="624" y="198" class="h">Saucer (on the lid)</text>
+<g class="l"><text x="624" y="236">• M5Stack Dial: ESP32-S3, ESPHome</text><text x="624" y="266">• PCA9685 #2: lid LEDs, fan-1 override</text><text x="624" y="296">• Fan 2: relay (power) + 25 kHz PWM</text><text x="624" y="326">• Light button, status light, light sensor</text><text x="624" y="356">• SGP41 VOC, SHT41 humidity</text><text x="624" y="386">• Top-of-chamber probe</text><text x="624" y="416">• Noctua fan 2 (System 2)</text><text x="624" y="456" class="c">Front-facing: display, button, status light</text></g>
+<!-- factory -->
+<rect x="1150" y="160" width="390" height="350" rx="18" fill="#123B33" stroke="#2EC4A0" stroke-width="3"/>
+<text x="1174" y="198" class="h">System 1 (factory)</text>
+<g class="l"><text x="1174" y="236">• U1 purifier port (6-pin)</text><text x="1174" y="266">• Cover-detect resistor in pigtail</text><text x="1174" y="296">• Noctua fan 1, printer-controlled</text><text x="1174" y="336">• NC relay contact in its 24 V line:</text><text x="1194" y="362">Dial can stop it, never start it</text><text x="1174" y="400">• Tach through an optocoupler:</text><text x="1194" y="426">Dial sees it running</text><text x="1174" y="466" class="c">Controller off → behaves like stock</text></g>
+<line x1="1095" y1="154" x2="1095" y2="530" stroke="#E040FB" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1030" y="142" class="c" style="fill:#E040FB">Isolation barrier</text>
+<line x1="1040" y1="350" x2="1150" y2="350" stroke="#2EC4A0" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<!-- barn -->
+<rect x="60" y="600" width="440" height="300" rx="18" fill="#3A1616" stroke="#C0392B" stroke-width="3"/>
+<text x="84" y="638" class="h">Barn power base</text>
+<g class="l"><text x="84" y="676">• Fused IEC inlet + switch</text><text x="84" y="706">• Mean Well LRS-350-24 (genuine)</text><text x="84" y="736">• PCA9685 #1 + heater MOSFETs</text><text x="84" y="766">• 3.3 V for probes, 4.7 kΩ pull-up</text><text x="84" y="796">• OE pull-up = fail-safe off</text><text x="84" y="836" class="c">Sits 10–12" right of the printer</text></g>
+<line x1="20" y1="740" x2="56" y2="740" stroke="#E24B4A" stroke-width="4" marker-end="url(#ar)"/>
+<text x="12" y="772" class="c">120 V</text>
+<!-- heater -->
+<rect x="600" y="620" width="440" height="280" rx="18" fill="#3D2410" stroke="#FF8A3D" stroke-width="3"/>
+<text x="624" y="658" class="h">Heater module (chamber floor)</text>
+<g class="l"><text x="624" y="696">• 2 × GOTOTOP 24 V 150 W PTC + fans</text><text x="624" y="726">• Staged: 300 W warm-up, 150 W hold</text><text x="624" y="756">• 95 °C thermal fuse on each element</text><text x="624" y="786">• Outlet probes A and B</text><text x="624" y="816">• Chamber probe on the frame</text><text x="624" y="856" class="c">One harness out through a foot and the floor</text></g>
+<!-- wifi -->
+<rect x="1150" y="620" width="390" height="280" rx="18" fill="#2A2640" stroke="#7F77DD" stroke-width="3"/>
+<text x="1174" y="658" class="h">Wi-Fi (optional)</text>
+<g class="l"><text x="1174" y="696">• Built-in web page</text><text x="1174" y="726">• Home Assistant thermostat</text><text x="1174" y="756">• Over-the-air updates</text><text x="1174" y="786">• Printer status via Moonraker</text><text x="1174" y="826" class="c">Runs fully standalone without it</text></g>
+<!-- links -->
+<path d="M500 680 C560 680 540 420 600 420" fill="none" stroke="#B9A8FF" stroke-width="6" marker-end="url(#ar)"/>
+<text x="60" y="480" class="l" style="fill:#B9A8FF">GX16 8-pin, about 2 m, quick-disconnect at lid edge</text>
+<text x="60" y="504" class="c">24 V · GND · SDA · SCL · OE · 1-Wire · spares</text>
+<line x1="500" y1="780" x2="596" y2="780" stroke="#FF8A3D" stroke-width="6" marker-end="url(#ar)"/>
+<text x="508" y="930" class="c" style="fill:#FF8A3D">2 × XT30 elements · GX12 fans + probes</text>
+<path d="M1040 470 C1100 520 1100 640 1150 680" fill="none" stroke="#7F77DD" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>
+<text x="60" y="975" class="f">Concept v0.7 · fail-safe: if the cable is unplugged or the Dial stops, the barn pulls OE high and every output, including the heaters, turns off</text>
+</svg>
